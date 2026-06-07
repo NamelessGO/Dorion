@@ -197,6 +197,12 @@ I do **not** maintain any instances of Dorion in any package repositories myself
     brew tap psharma04/dorion
     brew install --cask dorion
     ```
+    > [!NOTE]
+    > The `psharma04/dorion` tap is not trusted by default. To receive updates, you need to trust it by running:
+    > ```sh
+    > brew trust psharma04/dorion
+    > ```
+    > This requirement will be enforced by default in a future Homebrew release.
 
 > [!NOTE]
 > Maintaining Dorion in a different package repository that I don't know about? Feel free to [open a PR](https://github.com/SpikeHD/Dorion/pulls) to add it here!
